@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MARUTI INTERIORS | Interior Design Studio for Homes and Workplaces</title>
+  <meta name="description"
+    content="Alder &amp; Stone designs calm, functional homes and workplaces: residential and commercial interiors, modular kitchens and renovations. Book a consultation.">
+  <!-- Replace example.com with your domain -->
+  <link rel="canonical" href="https://www.example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alder &amp; Stone | Interior Design Studio">
+  <meta property="og:description" content="Timeless homes and workplaces, designed around you.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1200&h=630&q=75">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&family=Libre+Caslon+Display&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <!-- Keep in step with CONFIG in js/data.js -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":["LocalBusiness","HomeAndConstructionBusiness"],"name":"Alder & Stone","description":"Interior design studio for homes and workplaces.","url":"https://www.example.com/","telephone":"+910000000000","email":"hello@example.com","address":{"@type":"PostalAddress","streetAddress":"Studio 00, Your Street","addressLocality":"Your City","postalCode":"000000","addressCountry":"IN"},"openingHours":"Mo-Sa 10:00-19:00"}
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#home">MARUTI INTERIORS</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu"
+      aria-label="Open menu"><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-solid" href="#contact">Book a Consultation</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <img class="hero-img" data-img="hero" alt="" fetchpriority="high">
+      <div class="hero-content wrap">
+        <h1>Transforming Spaces Into Timeless Experiences.</h1>
+        <div class="hero-side">
+          <p>We are an interior design studio creating warm, practical homes and workplaces, from the first sketch to
+            the final cushion.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="#portfolio">Explore Our Work</a>
+            <a class="btn btn-ghost" href="#contact">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About Us"><span></span></a>
+    </section>
+
+    <section class="section wrap about" id="about">
+      <div class="about-media">
+        <figure class="frame tall" data-reveal="image"><img data-img="about1" alt="" loading="lazy"></figure>
+        <figure class="frame inset" data-reveal="image"><img data-img="about2" alt="" loading="lazy"></figure>
+      </div>
+      <div data-reveal="right">
+        <h2>A young studio with an unhurried way of working</h2>
+        <p class="lead">Good interiors are felt before they are noticed: light where you need it, a place for
+          everything, materials that age well.</p>
+        <dl class="values">
+          <dt>Vision</dt>
+          <dd>Spaces that stay relevant long after trends pass.</dd>
+          <dt>Mission</dt>
+          <dd>To make considered design clear, honest and achievable for every client.</dd>
+          <dt>Philosophy</dt>
+          <dd>Function first, then restraint. Fewer, better things in natural tones.</dd>
+        </dl>
+        <ul class="highlights" id="highlights"></ul>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="wrap">
+        <header class="head" data-reveal="up">
+          <h2>What we design</h2>
+          <p>Full projects or a single room. Open any service to see what it includes.</p>
+        </header>
+        <div class="service-layout">
+          <div class="service-preview" aria-hidden="true"><img id="servicePreview" alt=""></div>
+          <ul id="serviceList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="portfolio">
+      <header class="head" data-reveal="up">
+        <h2>Our projects</h2>
+        <p>Sample concepts showing our design direction. Select a project for details.</p>
+      </header>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="wrap">
+        <header class="head" data-reveal="up">
+          <h2>Our design process</h2>
+          <p>Five stages, each agreed with you before the next begins.</p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="wrap why-grid">
+        <h2 data-reveal="left">Why clients choose us</h2>
+        <ul id="reasons"></ul>
+      </div>
+    </section>
+
+    <section class="section wrap testimonials" id="testimonials" aria-roledescription="carousel">
+      <header class="head" data-reveal="up">
+        <h2>Client words</h2>
+        <p>Placeholder testimonials, to be replaced with real client reviews.</p>
+      </header>
+      <div class="slider" data-reveal="fade">
+        <div class="track" id="track" aria-live="polite"></div>
+      </div>
+      <div class="slider-nav">
+        <button id="prev" aria-label="Previous testimonial">&#8592;</button>
+        <span id="count"></span>
+        <button id="next" aria-label="Next testimonial">&#8594;</button>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="ctaTitle">
+      <img data-img="cta" alt="" loading="lazy">
+      <div class="cta-content" data-reveal="up">
+        <h2 id="ctaTitle">Let's Create a Space That Feels Like You.</h2>
+        <p>Tell us about your home or workplace. We'll talk through ideas, budget and next steps.</p>
+        <a class="btn btn-light" href="#contact">Start Your Project</a>
+      </div>
+    </section>
+
+    <section class="section wrap contact" id="contact">
+      <div data-reveal="left">
+        <h2>Let's talk about your space</h2>
+        <address>
+          <h3>Studio</h3>
+          <p data-config="address"></p>
+          <h3>Phone</h3>
+          <p><a data-tel></a></p>
+          <h3>Email</h3>
+          <p><a data-mail></a></p>
+          <h3>Hours</h3>
+          <div id="hours"></div>
+          <h3>Services Available in</h3>
+          <div id="services-areas"></div>
+        </address>
+        <ul class="social" data-social></ul>
+        <a class="btn btn-olive" data-whatsapp target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+
+      <form id="form" novalidate data-reveal="right">
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"
+            required><small id="name-error"></small></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email"
+            autocomplete="email" required><small id="email-error"></small></div>
+        <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel"
+            autocomplete="tel" required><small id="phone-error"></small></div>
+        <div class="field"><label for="service">Service required</label><select id="service" name="service" required>
+            <option value="">Choose a service</option>
+          </select><small id="service-error"></small></div>
+        <div class="field"><label for="location">Project location</label><input id="location" name="location"
+            required><small id="location-error"></small></div>
+        <div class="field"><label for="budget">Estimated budget</label>
+          <select id="budget" name="budget" required>
+            <option value="">Choose a range</option>
+            <option>Under ₹3 lakh</option>
+            <option>₹3 to 8 lakh</option>
+            <option>₹8 to 20 lakh</option>
+            <option>Above ₹20 lakh</option>
+            <option>Not sure yet</option>
+          </select><small id="budget-error"></small>
+        </div>
+        <div class="field full"><label for="message">Message or project details</label><textarea id="message"
+            name="message" rows="5" required></textarea><small id="message-error"></small></div>
+        <div class="full">
+          <button class="btn btn-solid" type="submit">Send Inquiry</button>
+          <p class="status" id="status" role="status"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="logo" href="#home">MARUTI INTERIORS</a>
+        <p>Warm, functional interiors for homes and workplaces.</p>
+        <ul class="social" data-social></ul>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="#about">About Us</a><a href="#portfolio">Portfolio</a><a href="#process">Our Process</a><a
+          href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+      </nav>
+      <nav aria-label="Services">
+        <h3>Services</h3>
+        <div id="footerServices"></div>
+      </nav>
+      <address>
+        <h3>Contact</h3>
+        <p data-config="address"></p><a data-tel></a><a data-mail></a>
+      </address>
+    </div>
+    <div class="wrap footer-base">
+      <p>&copy; <span id="year"></span> MARUTI INTERIORS. All rights reserved.</p><a href="#home">Back to top
+        &#8593;</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close project">&times;</button>
+    <img id="modalImg" alt="">
+    <div class="modal-body">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <dl>
+        <dt>Category</dt>
+        <dd id="modalCat"></dd>
+        <dt>Area</dt>
+        <dd id="modalArea"></dd>
+        <dt>Timeline</dt>
+        <dd id="modalTime"></dd>
+      </dl>
+      <a class="btn btn-solid" href="#contact" id="modalCta">Discuss a similar project</a>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>
